@@ -1,0 +1,121 @@
+id,commitment_code,meeting_id,department,owner_name,story_points,cross_team_deps,owner_Load_pct,historical_on_time_rate,transcript_ambiguity_score,estimated_financial_exposure_tl,sla_daily_penalty_tl,delay_days,high_risk_label,business_decision_taken
+1,CMT-001,5,Mühendislik,Ahmet Yılmaz,13,4,92.0,0.74,0.68,120000.0,8500.0,6,1,Acil Redis Kümesi Bütçe Onayı ve İkinci Kıdemli Backend Mühendisi Ataması
+2,CMT-002,12,Altyapı ve FinOps,Deniz Aydın,8,2,68.0,0.94,0.22,180000.0,4200.0,0,0,Mesai Dışı Otomatik Kapatma Betiğinin Devreye Alınması ve Spot Küme Geçişi
+3,CMT-003,9,Bilgi Güvenliği,Elif Yıldız,13,3,84.0,0.86,0.45,250000.0,15000.0,3,1,KMS AES-256 Şifreleme Zorunluluğu ve Açık Depolama Kovalarının Anında İmhası
+4,CMT-004,5,Mühendislik,Ahmet Yılmaz,13,4,95.0,0.74,0.71,95000.0,6500.0,5,1,RabbitMQ Asenkron Kargo Kuyruğunun Ayrıştırılması ve Görev Devri
+5,CMT-005,8,Mobil,Ayşe Kaya,8,3,76.0,0.92,0.34,85000.0,5000.0,1,0,iOS 18 Çökme Yamasının Öncelikli Yayınlanması ve Ortak Çekirdek Kütüphane
+6,CMT-006,5,Ürün,Canan Kaya,5,2,70.0,0.89,0.28,65000.0,3000.0,0,0,Mobil API Swagger Sözleşmesinin Kilitlenmesi ve Tek Tıkla Ödeme Akışı
+7,CMT-007,10,Operasyon,Kemal Arslan,8,3,86.0,0.79,0.62,320000.0,18000.0,4,1,Banka SLA Cezasını Önlemek İçin Yedek Sunucu Kümesi ve Hukuki Ek Protokol
+8,CMT-008,15,Veri Bilimi,Murat Kaya,8,1,72.0,0.91,0.25,110000.0,4000.0,0,0,Yerel Whisper ve Ollama Modellerinin Şirket İçi GPU Sunucusuna Sabitlenmesi
+9,CMT-009,10,Mühendislik,Burak Demir,3,0,70.3,0.77,0.33,201000.0,13200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+10,CMT-010,11,Altyapı ve FinOps,Deniz Aydın,21,2,51.9,0.86,0.83,42000.0,1600.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+11,CMT-011,12,Mobil,Ayşe Kaya,5,2,62.3,0.97,0.54,74000.0,3500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+12,CMT-012,13,Ürün,Canan Kaya,5,1,80.9,0.79,0.37,123000.0,5400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+13,CMT-013,14,Bilgi Güvenliği,Elif Yıldız,3,3,72.1,0.98,0.48,170000.0,10700.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+14,CMT-014,15,Veri Bilimi,Murat Kaya,21,1,62.1,0.88,0.82,276000.0,17700.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+15,CMT-015,16,Operasyon,Kemal Arslan,13,1,87.1,0.76,0.54,86000.0,3500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+16,CMT-016,5,Mühendislik,Ahmet Yılmaz,21,2,90.0,0.71,0.82,101000.0,6800.0,4,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+17,CMT-017,10,Mühendislik,Burak Demir,5,3,87.3,0.89,0.49,43000.0,1800.0,1,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+18,CMT-018,11,Altyapı ve FinOps,Deniz Aydın,5,4,68.0,0.96,0.56,157000.0,10300.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+19,CMT-019,12,Mobil,Ayşe Kaya,5,1,61.4,0.91,0.34,178000.0,11700.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+20,CMT-020,5,Ürün,Canan Kaya,8,1,87.9,0.87,0.36,47000.0,1600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+21,CMT-021,6,Bilgi Güvenliği,Elif Yıldız,13,2,67.5,0.91,0.65,97000.0,5100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+22,CMT-022,7,Veri Bilimi,Murat Kaya,3,3,76.1,0.8,0.55,62000.0,2900.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+23,CMT-023,8,Operasyon,Kemal Arslan,3,5,94.3,0.74,0.67,79000.0,5300.0,6,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+24,CMT-024,9,Mühendislik,Ahmet Yılmaz,8,3,89.2,0.7,0.59,75000.0,5100.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+25,CMT-025,10,Mühendislik,Burak Demir,3,2,76.7,0.75,0.4,276000.0,17200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+26,CMT-026,11,Altyapı ve FinOps,Deniz Aydın,3,1,68.0,0.84,0.41,235000.0,16200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+27,CMT-027,12,Mobil,Ayşe Kaya,5,3,82.4,0.83,0.56,184000.0,12600.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+28,CMT-028,13,Ürün,Canan Kaya,5,3,70.0,0.9,0.52,255000.0,12300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+29,CMT-029,14,Bilgi Güvenliği,Elif Yıldız,5,0,56.6,0.9,0.34,37000.0,2200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+30,CMT-030,15,Veri Bilimi,Murat Kaya,5,0,60.9,0.82,0.32,103000.0,5100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+31,CMT-031,16,Operasyon,Kemal Arslan,21,2,75.3,0.78,0.81,58000.0,3300.0,2,1,Erken Uyarı Eskalasyonu ve Günlük Yönetici Takibi
+32,CMT-032,13,Mühendislik,Ahmet Yılmaz,13,2,95.9,0.79,0.77,59000.0,2700.0,2,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+33,CMT-033,14,Mühendislik,Burak Demir,3,1,67.7,0.82,0.33,103000.0,4100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+34,CMT-034,15,Altyapı ve FinOps,Deniz Aydın,13,3,76.7,0.84,0.77,167000.0,5100.0,1,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+35,CMT-035,16,Mobil,Ayşe Kaya,5,1,68.6,0.84,0.37,49000.0,2200.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+36,CMT-036,5,Ürün,Canan Kaya,8,4,81.6,0.83,0.75,214000.0,13100.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+37,CMT-037,6,Bilgi Güvenliği,Elif Yıldız,13,1,64.9,0.98,0.59,168000.0,10100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+38,CMT-038,7,Veri Bilimi,Murat Kaya,3,2,75.1,0.92,0.35,270000.0,9000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+39,CMT-039,8,Operasyon,Kemal Arslan,3,2,88.3,0.74,0.34,253000.0,10100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+40,CMT-040,9,Mühendislik,Ahmet Yılmaz,21,0,93.7,0.77,0.63,99000.0,5600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+41,CMT-041,10,Mühendislik,Burak Demir,5,1,65.9,0.86,0.39,263000.0,17700.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+42,CMT-042,11,Altyapı ve FinOps,Deniz Aydın,13,2,67.9,0.84,0.66,159000.0,5600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+43,CMT-043,12,Mobil,Ayşe Kaya,3,4,65.1,0.83,0.68,207000.0,11300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+44,CMT-044,13,Ürün,Canan Kaya,21,1,77.9,0.96,0.66,63000.0,2200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+45,CMT-045,14,Bilgi Güvenliği,Elif Yıldız,8,1,62.3,0.86,0.51,244000.0,12300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+46,CMT-046,15,Veri Bilimi,Murat Kaya,3,0,72.7,0.81,0.15,224000.0,12400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+47,CMT-047,16,Operasyon,Kemal Arslan,5,3,84.6,0.78,0.43,53000.0,3500.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+48,CMT-048,5,Mühendislik,Ahmet Yılmaz,21,0,85.1,0.77,0.65,45000.0,2000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+49,CMT-049,6,Mühendislik,Burak Demir,8,1,69.5,0.75,0.53,252000.0,11700.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+50,CMT-050,7,Altyapı ve FinOps,Deniz Aydın,5,4,80.3,0.98,0.73,41000.0,2400.0,2,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+51,CMT-051,8,Mobil,Ayşe Kaya,13,3,79.9,0.96,0.68,228000.0,7800.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+52,CMT-052,5,Ürün,Canan Kaya,13,1,82.5,0.86,0.53,230000.0,9000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+53,CMT-053,6,Bilgi Güvenliği,Elif Yıldız,5,2,64.4,0.8,0.54,121000.0,6100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+54,CMT-054,7,Veri Bilimi,Murat Kaya,3,1,89.1,0.79,0.47,100000.0,3400.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+55,CMT-055,8,Operasyon,Kemal Arslan,8,3,77.4,0.81,0.63,129000.0,6800.0,1,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+56,CMT-056,9,Mühendislik,Ahmet Yılmaz,13,0,99.0,0.77,0.55,217000.0,12300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+57,CMT-057,10,Mühendislik,Burak Demir,13,0,81.9,0.8,0.45,243000.0,14300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+58,CMT-058,11,Altyapı ve FinOps,Deniz Aydın,21,1,63.3,0.9,0.7,66000.0,3100.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+59,CMT-059,12,Mobil,Ayşe Kaya,5,2,63.0,0.91,0.35,105000.0,5000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+60,CMT-060,13,Ürün,Canan Kaya,13,2,78.3,0.87,0.73,270000.0,16000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+61,CMT-061,14,Bilgi Güvenliği,Elif Yıldız,8,2,75.0,0.86,0.62,219000.0,12500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+62,CMT-062,15,Veri Bilimi,Murat Kaya,5,1,61.4,0.95,0.42,223000.0,10800.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+63,CMT-063,16,Operasyon,Kemal Arslan,13,2,75.3,0.82,0.53,219000.0,13300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+64,CMT-064,9,Mühendislik,Ahmet Yılmaz,13,1,98.1,0.8,0.57,172000.0,11500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+65,CMT-065,10,Mühendislik,Burak Demir,13,1,75.9,0.84,0.59,113000.0,6800.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+66,CMT-066,11,Altyapı ve FinOps,Deniz Aydın,21,3,77.8,0.91,0.92,144000.0,5200.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+67,CMT-067,12,Mobil,Ayşe Kaya,13,1,61.4,0.93,0.64,163000.0,9000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+68,CMT-068,5,Ürün,Canan Kaya,13,0,66.6,0.82,0.45,167000.0,5900.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+69,CMT-069,6,Bilgi Güvenliği,Elif Yıldız,13,3,77.2,0.8,0.71,168000.0,7800.0,1,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+70,CMT-070,7,Veri Bilimi,Murat Kaya,13,2,83.1,0.94,0.53,251000.0,13300.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+71,CMT-071,8,Operasyon,Kemal Arslan,3,4,77.0,0.77,0.69,240000.0,12400.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+72,CMT-072,9,Mühendislik,Ahmet Yılmaz,21,4,88.6,0.71,0.92,130000.0,7400.0,6,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+73,CMT-073,10,Mühendislik,Burak Demir,5,3,89.6,0.93,0.56,257000.0,13800.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+74,CMT-074,11,Altyapı ve FinOps,Deniz Aydın,3,2,55.1,0.91,0.32,128000.0,4900.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+75,CMT-075,12,Mobil,Ayşe Kaya,8,3,65.4,0.95,0.71,97000.0,3200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+76,CMT-076,13,Ürün,Canan Kaya,21,0,86.6,0.81,0.56,270000.0,8500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+77,CMT-077,14,Bilgi Güvenliği,Elif Yıldız,5,1,56.6,0.82,0.3,199000.0,10500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+78,CMT-078,15,Veri Bilimi,Murat Kaya,13,3,83.0,0.78,0.76,218000.0,7500.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+79,CMT-079,16,Operasyon,Kemal Arslan,8,1,68.8,0.75,0.51,270000.0,12400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+80,CMT-080,13,Mühendislik,Ahmet Yılmaz,3,2,98.9,0.71,0.48,109000.0,6300.0,3,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+81,CMT-081,14,Mühendislik,Burak Demir,21,3,72.4,0.82,0.88,159000.0,6900.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+82,CMT-082,15,Altyapı ve FinOps,Deniz Aydın,13,1,79.8,0.95,0.66,208000.0,9900.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+83,CMT-083,16,Mobil,Ayşe Kaya,21,3,70.1,0.9,0.9,214000.0,8700.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+84,CMT-084,5,Ürün,Canan Kaya,3,1,71.5,0.92,0.37,199000.0,8600.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+85,CMT-085,6,Bilgi Güvenliği,Elif Yıldız,8,1,62.4,0.95,0.42,251000.0,14600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+86,CMT-086,7,Veri Bilimi,Murat Kaya,21,0,88.4,0.77,0.73,155000.0,9400.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+87,CMT-087,8,Operasyon,Kemal Arslan,13,2,68.5,0.75,0.63,95000.0,5400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+88,CMT-088,9,Mühendislik,Ahmet Yılmaz,13,2,84.3,0.86,0.67,121000.0,5800.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+89,CMT-089,10,Mühendislik,Burak Demir,8,1,83.6,0.79,0.52,268000.0,15400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+90,CMT-090,11,Altyapı ve FinOps,Deniz Aydın,5,3,59.3,0.94,0.62,181000.0,12500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+91,CMT-091,12,Mobil,Ayşe Kaya,8,1,59.4,0.8,0.47,102000.0,7000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+92,CMT-092,13,Ürün,Canan Kaya,5,2,80.6,0.79,0.35,105000.0,5200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+93,CMT-093,14,Bilgi Güvenliği,Elif Yıldız,5,5,63.6,0.96,0.62,51000.0,2500.0,2,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+94,CMT-094,15,Veri Bilimi,Murat Kaya,3,1,84.3,0.94,0.25,96000.0,5000.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+95,CMT-095,16,Operasyon,Kemal Arslan,21,2,86.6,0.85,0.8,258000.0,10800.0,3,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+96,CMT-096,5,Mühendislik,Ahmet Yılmaz,13,1,92.6,0.78,0.63,267000.0,10200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+97,CMT-097,6,Mühendislik,Burak Demir,8,3,66.7,0.76,0.52,36000.0,1700.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+98,CMT-098,7,Altyapı ve FinOps,Deniz Aydın,8,0,59.6,0.88,0.47,52000.0,2000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+99,CMT-099,8,Mobil,Ayşe Kaya,21,3,82.0,0.89,0.92,194000.0,12900.0,4,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+100,CMT-100,5,Ürün,Canan Kaya,3,0,81.8,0.89,0.35,261000.0,12400.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+101,CMT-101,6,Bilgi Güvenliği,Elif Yıldız,8,3,84.3,0.89,0.62,55000.0,1700.0,2,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+102,CMT-102,7,Veri Bilimi,Murat Kaya,8,2,60.8,0.8,0.59,246000.0,13200.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+103,CMT-103,8,Operasyon,Kemal Arslan,8,2,90.9,0.73,0.55,143000.0,5900.0,4,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+104,CMT-104,9,Mühendislik,Ahmet Yılmaz,13,2,88.8,0.68,0.62,117000.0,6600.0,4,1,Sprint Kapsam Daraltma ve Görev Yeniden Dağıtımı
+105,CMT-105,10,Mühendislik,Burak Demir,8,2,76.9,0.86,0.52,221000.0,7000.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+106,CMT-106,11,Altyapı ve FinOps,Deniz Aydın,8,1,54.5,0.97,0.55,237000.0,7100.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+107,CMT-107,12,Mobil,Ayşe Kaya,13,0,69.6,0.92,0.49,143000.0,4600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+108,CMT-108,13,Ürün,Canan Kaya,21,1,66.6,0.95,0.75,42000.0,2300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+109,CMT-109,14,Bilgi Güvenliği,Elif Yıldız,5,1,56.4,0.87,0.33,241000.0,8300.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+110,CMT-110,15,Veri Bilimi,Murat Kaya,5,2,81.5,0.85,0.42,240000.0,16600.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+111,CMT-111,16,Operasyon,Kemal Arslan,13,2,79.5,0.87,0.66,250000.0,16100.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+112,CMT-112,9,Mühendislik,Ahmet Yılmaz,13,1,97.6,0.71,0.45,213000.0,13500.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+113,CMT-113,10,Mühendislik,Burak Demir,5,2,76.5,0.8,0.54,127000.0,8500.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+114,CMT-114,11,Altyapı ve FinOps,Deniz Aydın,5,2,58.0,0.98,0.36,217000.0,12600.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama
+115,CMT-115,12,Mobil,Ayşe Kaya,13,5,77.8,0.93,0.81,271000.0,9500.0,5,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+116,CMT-116,5,Ürün,Canan Kaya,8,4,84.2,0.86,0.71,147000.0,8700.0,3,1,Çapraz Bağımlılık İzolasyonu ve Ek Mühendislik Kaynağı Ataması
+117,CMT-117,6,Bilgi Güvenliği,Elif Yıldız,5,0,79.4,0.84,0.35,132000.0,4400.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+118,CMT-118,7,Veri Bilimi,Murat Kaya,21,2,69.5,0.89,0.9,249000.0,7800.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+119,CMT-119,8,Operasyon,Kemal Arslan,5,2,95.6,0.89,0.54,141000.0,4800.0,0,0,Standart Sprint Akışı ve Otomatik Doğrulama
+120,CMT-120,9,Mühendislik,Ahmet Yılmaz,13,1,83.0,0.67,0.53,49000.0,2200.0,1,0,Standart Sprint Akışı ve Otomatik Doğrulama

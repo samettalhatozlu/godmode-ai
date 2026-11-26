@@ -1,0 +1,22 @@
+# Gizli bilgiler ve kişisel veriler imaja girmez
+.env
+.env.*
+!.env.example
+data/auth.db
+data/recordings/
+data/decision_briefs/.cache/
+
+# Geliştirme dosyaları
+.git
+.gitignore
+.github/
+docs/
+tests/
+**/__pycache__
+*.py[cod]
+.DS_Store
+*.zip
+*.pdf
+*.docx
+*.mp4
+*.mp3

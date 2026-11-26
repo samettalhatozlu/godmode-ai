@@ -1,0 +1,353 @@
+{
+ "meeting_id": 1,
+ "meeting_title": "TÜYİD Zirve 2025 Panel 1 : Liderler Gözünden",
+ "generated_at": "2026-11-14 15:57:57",
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b",
+ "latency_sec": 261.4,
+ "segment_count": 740,
+ "chunk_count": 9,
+ "evidence_total": 30,
+ "evidence_verified": 30,
+ "evidence_verified_pct": 100.0,
+ "brief": {
+  "ozet": "CEO Paneli, yatırımcı ilişkilerinin stratejik önemi, şeffaflık, dijital dönüşüm ve bilgi demokratikleşmesi konularını vurguladı. Katılımcılar, yönetim kurulu riskleri, eğitim ihtiyacı ve orta ölçekli şirketlerde kurumsal korkuya dikkat çekti. Dijital araçların ve eşit bilgi erişiminin yatırımcı güveni ve ekonomik değer yaratma üzerindeki etkisi tartışıldı.",
+  "toplanti_turu": "panel",
+  "ana_temalar": [
+   {
+    "baslik": "Yatırımcı ilişkilerinin stratejik önemi",
+    "aciklama": "Yatırımcı ilişkileri, şirketlerin değer yaratma ve karar alma süreçlerinde kritik bir fonksiyon olarak vurgulandı.",
+    "kanit": [
+     {
+      "zaman": "03:42",
+      "konusmaci": "Panelistler",
+      "alinti": "Yatırımcı ilişkilerinin aslında şirketlerin destekinde, şirketlerin başarısında, destek kalibrasyonunda çok önemli bir ortak.",
+      "start_time": 222.6,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "04:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Şimdi arzlanımla başlamak istiyorum ben. Arzlanım yönetim kurularına stratejik olarak ve hep birlikte yapan bir lideriz.",
+      "start_time": 273.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Dijital dönüşüm ve yapay zeka",
+    "aciklama": "Yapay zeka ve dijital eğitimlerin yatırımcı ilişkilerinde kullanılması gerektiği vurgulandı.",
+    "kanit": [
+     {
+      "zaman": "06:44",
+      "konusmaci": "Panelistler",
+      "alinti": "Yapay zekayla ne yaptığımızı anlatmamız lazım.",
+      "start_time": 404.2,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "06:49",
+      "konusmaci": "Panelistler",
+      "alinti": "Analistlerle konuşurken yatırımcılarla konuşurken artık örnekleri kullanmamız lazım.",
+      "start_time": 409.86,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Şeffaflık ve Hesap Verebilirlik",
+    "aciklama": "Şirketlerin yatırımcı ilişkilerinde şeffaflık ve hesap verebilirliğin kritik olduğu vurgulandı.",
+    "kanit": [
+     {
+      "zaman": "13:28",
+      "konusmaci": "Panelistler",
+      "alinti": "Ben bunu çok önemsiyorum. Hem şeffaflık, hesap verebilegü ve",
+      "start_time": 808.1,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "13:33",
+      "konusmaci": "Panelistler",
+      "alinti": "görenleminde. Dolayısıyla bu iletişiminin tutarlı olması",
+      "start_time": 813.5,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Bilginin Demokratikleşmesi",
+    "aciklama": "Şirketler, bilgiye eşit erişimin yatırımcıların bilinçli karar almasını sağlayacağını vurguluyor.",
+    "kanit": [
+     {
+      "zaman": "48:38",
+      "konusmaci": "Panelistler",
+      "alinti": "Tam da bunu söylemişken bilgi çok demokratikleşiyor.",
+      "start_time": 2918.78,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:20",
+      "konusmaci": "Panelistler",
+      "alinti": "bir yolunu bulup, bilgi, demokratikleştirip herkes için eşit",
+      "start_time": 2960.3,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:31",
+      "konusmaci": "Panelistler",
+      "alinti": "herkese eşit.",
+      "start_time": 2971.06,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "kararlar_ve_gorusler": [
+   {
+    "ifade": "Yatırımcı ilişkileri yönetim kurulu üyeleri için yüksek risk taşıyor.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "05:45",
+      "konusmaci": "Panelistler",
+      "alinti": "Bir yönetim kuruluğunda oturmak çok riskli.",
+      "start_time": 345.1,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Eğitim ve sertifikasyonların yöneticilerin yetkinliğini artırması gerekiyor.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "06:03",
+      "konusmaci": "Panelistler",
+      "alinti": "Aldığınız sertifikasyonlardan eğitimlerden bahsetti.",
+      "start_time": 363.8,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Mevcut strateji toplantıları yetersiz, yeni yaklaşımlar gerekli.",
+    "konusmaci": "Moderatör",
+    "kanit": [
+     {
+      "zaman": "07:01",
+      "konusmaci": "Moderatör",
+      "alinti": "Daha önce ne yapıyorduk? Strategi toplantıları yapıyorduk.",
+      "start_time": 421.0,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Şeffaf ve tutarlı iletişim, paydaş güvenini artırır.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "13:28",
+      "konusmaci": "Panelistler",
+      "alinti": "Ben bunu çok önemsiyorum. Hem şeffaflık, hesap verebilegü ve",
+      "start_time": 808.1,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Bilgi demokratikleşmeli, herkes eşit şekilde faydalanmalı.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "49:31",
+      "konusmaci": "Panelistler",
+      "alinti": "herkese eşit.",
+      "start_time": 2971.06,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:20",
+      "konusmaci": "Panelistler",
+      "alinti": "bir yolunu bulup, bilgi, demokratikleştirip herkes için eşit",
+      "start_time": 2960.3,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "riskler": [
+   {
+    "baslik": "Yönetim kurulu sorumlulukları ve yasal riskler",
+    "onem": "Yüksek",
+    "aciklama": "Yönetim kurulu üyelerinin sorumlulukları artıyor ve yerine getirilmesi zorlaşıyor.",
+    "kanit": [
+     {
+      "zaman": "05:47",
+      "konusmaci": "Panelistler",
+      "alinti": "Bir sürü sorumlu hukları var ve bunların yerine getirmek o kadar da kolay değil.",
+      "start_time": 347.1,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Bilgi Erişiminin Eşitsizliği",
+    "onem": "Orta",
+    "aciklama": "Bazı yatırımcıların bilgiye ulaşamaması, karar kalitesini düşürebilir.",
+    "kanit": [
+     {
+      "zaman": "49:41",
+      "konusmaci": "Panelistler",
+      "alinti": "bir konunun mutlaka derin uzmanı olmadığını öneriyorum.",
+      "start_time": 2981.5,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:36",
+      "konusmaci": "Panelistler",
+      "alinti": "bilginin demokratikleşmesine katkıda bulunmalarını ve kendileri içinde",
+      "start_time": 2976.8,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Şeffaflık Eksikliği",
+    "onem": "Orta",
+    "aciklama": "Yetersiz şeffaflık, yatırımcı güvenini zedeler.",
+    "kanit": [
+     {
+      "zaman": "49:28",
+      "konusmaci": "Panelistler",
+      "alinti": "konulara değindi. Çok önemli, şeffaf bir şekilde ama",
+      "start_time": 2968.18,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:23",
+      "konusmaci": "Panelistler",
+      "alinti": "bir şekilde duyurmak lazım.",
+      "start_time": 2963.94,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "yonetici_eylem_onerileri": [
+   {
+    "eylem": "Yönetim kurulu üyeleri için risk yönetimi ve sorumluluk bilincini artıracak eğitim programı başlatılmalı.",
+    "gerekce": "Yönetim kurulu risklerinin yüksek olduğu ve sorumlulukların zorlaştığı vurgulandı.",
+    "kanit": [
+     {
+      "zaman": "05:45",
+      "konusmaci": "Panelistler",
+      "alinti": "Bir yönetim kuruluğunda oturmak çok riskli.",
+      "start_time": 345.1,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "05:47",
+      "konusmaci": "Panelistler",
+      "alinti": "Bir sürü sorumlu hukları var ve bunların yerine getirmek o kadar da kolay değil.",
+      "start_time": 347.1,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Yatırımcı ilişkileri ekipleri için yapay zeka destekli raporlama ve iletişim araçları geliştirilmesi.",
+    "gerekce": "Dijital dönüşüm ve yapay zekanın yatırımcı iletişiminde kullanılması gerektiği belirtildi.",
+    "kanit": [
+     {
+      "zaman": "06:44",
+      "konusmaci": "Panelistler",
+      "alinti": "Yapay zekayla ne yaptığımızı anlatmamız lazım.",
+      "start_time": 404.2,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "06:49",
+      "konusmaci": "Panelistler",
+      "alinti": "Analistlerle konuşurken yatırımcılarla konuşurken artık örnekleri kullanmamız lazım.",
+      "start_time": 409.86,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Şeffaflık ve tutarlı iletişim protokolleri oluşturularak tüm paydaşlara düzenli bilgi akışı sağlanmalı.",
+    "gerekce": "Şeffaflık ve tutarlı iletişimin paydaş güvenini artırdığı vurgulandı.",
+    "kanit": [
+     {
+      "zaman": "13:28",
+      "konusmaci": "Panelistler",
+      "alinti": "Ben bunu çok önemsiyorum. Hem şeffaflık, hesap verebilegü ve",
+      "start_time": 808.1,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "13:33",
+      "konusmaci": "Panelistler",
+      "alinti": "görenleminde. Dolayısıyla bu iletişiminin tutarlı olması",
+      "start_time": 813.5,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "ekip_eylemleri": [
+   {
+    "eylem": "Yatırımcı ilişkileri ekibi, bilgi demokratikleşmesi kapsamında veri platformu tasarlayarak küçük ve bireysel yatırımcılara erişim sağlayacak.",
+    "ilgili_birim": "Yatırımcı İlişkileri",
+    "oncelik": "Yüksek",
+    "kanit": [
+     {
+      "zaman": "48:38",
+      "konusmaci": "Panelistler",
+      "alinti": "Tam da bunu söylemişken bilgi çok demokratikleşiyor.",
+      "start_time": 2918.78,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "49:32",
+      "konusmaci": "Panelistler",
+      "alinti": "büyük yatırımcıyada, küçük yatırımcıyada, bireysel yatırımcıyada",
+      "start_time": 2972.2,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Eğitim birimi, yöneticiler için sertifikasyon ve dijital yetkinlik programları hazırlamalı.",
+    "ilgili_birim": "İnsan Kaynakları",
+    "oncelik": "Orta",
+    "kanit": [
+     {
+      "zaman": "06:03",
+      "konusmaci": "Panelistler",
+      "alinti": "Aldığınız sertifikasyonlardan eğitimlerden bahsetti.",
+      "start_time": 363.8,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Strateji ofisi, mevcut strateji toplantı formatını gözden geçirerek yeni metodolojiler (ör. senaryo planlama) eklemeli.",
+    "ilgili_birim": "Strateji ve Planlama",
+    "oncelik": "Orta",
+    "kanit": [
+     {
+      "zaman": "07:01",
+      "konusmaci": "Moderatör",
+      "alinti": "Daha önce ne yapıyorduk? Strategi toplantıları yapıyorduk.",
+      "start_time": 421.0,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "ik": null,
+  "kisitlar": "Orta ölçekli şirketlerde kurumsal korku ve ölçek etkisiyle ilgili detaylar, yatırımcı güveni ölçüm metrikleri ve dijital dönüşüm bütçe planlaması notlarda yer almıyor."
+ }
+}

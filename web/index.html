@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GodMode AI : Toplantı Sonrası Karar Destek Sistemi</title>
+  <meta name="description" content="GodMode AI: toplantı kayıtlarını yönetici, insan kaynakları ve ekip lideri için kanıta dayalı karar raporlarına dönüştüren yapay zeka destekli karar destek sistemi.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">İçeriğe geç</a>
+  <div class="login-screen" id="login-screen" hidden></div>
+  <div class="app" id="app" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Ana menü">
+      <a class="brand" href="#/overview" aria-label="GodMode AI ana sayfa">
+        <img class="brand-logo" src="/assets/logo.svg" alt="" width="34" height="34">
+        <div>
+          <div class="brand-name">GodMode AI</div>
+          <div class="brand-sub">Toplantı sonrası karar desteği</div>
+        </div>
+      </a>
+      <nav id="nav"></nav>
+      <div class="sidebar-footer">
+        <strong>GodMode AI</strong> v1.0<br>
+        Kanıta dayalı karar desteği
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="btn btn-ghost btn-icon menu-toggle" id="menu-toggle" aria-label="Menüyü aç" aria-controls="sidebar" aria-expanded="false">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="search" role="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label for="global-search" class="sr-only">Tüm toplantı konuşmalarında ara</label>
+          <input id="global-search" type="search" autocomplete="off" placeholder="Toplantılarda ne konuşuldu? Arayın (ör. yapay zeka, Redis)" aria-controls="search-results">
+          <div class="search-results" id="search-results" role="listbox" hidden></div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-sm tour-button" id="tour-button" title="Uygulamayı adım adım tanıyın" aria-label="Uygulama rehberini başlat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M6 5h10l3 3-3 3H6zM18 13H8l-3 3 3 3h10z"/></svg><span class="tour-button-label">Rehber</span>
+          </button>
+          <span class="status-pill" id="system-status" title="Sistem durumu"><span class="status-dot"></span><span class="label">Bağlanıyor</span></span>
+          <button class="btn btn-ghost btn-icon" id="theme-toggle" aria-label="Açık veya koyu temaya geç">
+            <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <div class="user-menu">
+            <button class="user-button" id="user-button" aria-haspopup="menu" aria-expanded="false" aria-controls="user-dropdown">
+              <span class="avatar" id="user-avatar" aria-hidden="true"></span><span class="user-name" id="user-name"></span>
+            </button>
+            <div class="user-dropdown" id="user-dropdown" role="menu" hidden>
+              <div class="user-dropdown-head"><strong id="user-fullname"></strong><span class="muted text-sm" id="user-role"></span></div>
+              <a class="user-dropdown-item" role="menuitem" href="#/settings">Profil ve ayarlar</a>
+              <button class="user-dropdown-item" role="menuitem" id="logout-button">Çıkış yap</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="content" id="content" tabindex="-1" aria-live="polite"></main>
+    </div>
+    <div class="pusula" id="pusula"></div>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-header">
+      <div>
+        <h2 id="modal-title">Pencere</h2>
+        <p class="muted text-sm" id="modal-subtitle"></p>
+      </div>
+      <button class="btn btn-ghost btn-icon" data-close aria-label="Kapat">
+        <svg viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-footer" id="modal-footer"></div>
+  </div>
+
+  <div class="toast-region" id="toasts" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

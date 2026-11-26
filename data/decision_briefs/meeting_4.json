@@ -1,0 +1,412 @@
+{
+ "meeting_id": 4,
+ "meeting_title": "TÜYİD Zirve 2023 Oturum 1 : CEO Gözüyle",
+ "generated_at": "2026-11-14 18:08:20",
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b, openai/gpt-oss-20b",
+ "models_used": [
+  "groq:openai/gpt-oss-120b",
+  "groq:openai/gpt-oss-20b"
+ ],
+ "latency_sec": 551.5,
+ "segment_count": 879,
+ "chunk_count": 11,
+ "evidence_total": 36,
+ "evidence_verified": 36,
+ "evidence_verified_pct": 100.0,
+ "brief": {
+  "ozet": "Toplantıda dijitalleşme ve sürdürülebilirlik, tüketici trendleri ve premiumlaşma konuları ön planda tutuldu. Katılımcılar, yüksek belirsizlik ortamında risk yönetiminin kritik olduğunu vurguladı. Sürdürülebilir ürünlere yönelim ve paketleme stratejileri tüketici davranışını şekillendirirken, enflasyonun tüketici harcamasını kısıtladığı belirtildi. Bu bağlamda, veri analitiği ve yapay zeka projelerinin ölçeklendirilmesi önerildi.",
+  "toplanti_turu": "panel",
+  "ana_temalar": [
+   {
+    "baslik": "Dijital ve sürdürülebilir dönüşüm",
+    "aciklama": "Katılımcılar dijitalleşme ve sürdürülebilirlik konularının şirketlerin gelecekteki başarısı için kritik olduğunu vurguluyor.",
+    "kanit": [
+     {
+      "zaman": "03:55",
+      "konusmaci": "Panelistler",
+      "alinti": "sürdürülebilirliği yapayızdaki ayı, digital dönüşüme",
+      "start_time": 235.08,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "04:03",
+      "konusmaci": "Panelistler",
+      "alinti": "getirdiği rüsle ve fırsatlar her zaman gündemimizde",
+      "start_time": 243.46,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Değişen tüketici trendleri (trains)",
+    "aciklama": "Şirketler, tüketici davranışlarındaki hızlı değişimleri \"dönüşen trenler\" olarak adlandırıp, bu trendleri yakından izliyor.",
+    "kanit": [
+     {
+      "zaman": "05:08",
+      "konusmaci": "Panelistler",
+      "alinti": "değişen trenlerden önce değişmeyen tren",
+      "start_time": 308.3,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "06:14",
+      "konusmaci": "Panelistler",
+      "alinti": "kısa vadeli değişen trenleri etkileyen mega trenler var",
+      "start_time": 374.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Sürdürülebilirlik ve çevre dostu ürünlere yönelim",
+    "aciklama": "Genç tüketiciler ve genel pazar, çevre dostu, sürdürülebilir ürünleri tercih ediyor ve bu alanda şirketler daha fazla adım atıyor.",
+    "kanit": [
+     {
+      "zaman": "09:40",
+      "konusmaci": "Panelistler",
+      "alinti": "Tüketicilerin gerçekten topluma faydası daha fazla olan daha çevre dostu",
+      "start_time": 580.44,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "09:46",
+      "konusmaci": "Panelistler",
+      "alinti": "Gerçekten sürdürülebilir konuda ciddiyetle doğru adımları atan şirketler",
+      "start_time": 586.5,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Premiumlaşma ve segment büyümesi",
+    "aciklama": "Premium segmentin, özellikle Türkiye’de global oranların altında olması fırsat yaratıyor; paketleme ve ürün çeşitliliği bu trendi destekliyor.",
+    "kanit": [
+     {
+      "zaman": "08:17",
+      "konusmaci": "Panelistler",
+      "alinti": "Pazarlarda premium segmentlerde bir büyüme takip ediyoruz",
+      "start_time": 497.82,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "08:32",
+      "konusmaci": "Panelistler",
+      "alinti": "Premiumlaşma konusunda fırsat olduğunu görüyoruz",
+      "start_time": 512.9,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Belirsizlik ve risk yönetimi",
+    "aciklama": "Katılımcılar, mevcut ortamın yüksek belirsizlik ve karmaşa içerdiğini ve risk yönetiminin kritik olduğunu vurguladı.",
+    "kanit": [
+     {
+      "zaman": "15:19",
+      "konusmaci": "Panelistler",
+      "alinti": "ciddi bir belirsizlik var bu da insanların üzerine kaygı getiriyor",
+      "start_time": 919.1,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "14:50",
+      "konusmaci": "Panelistler",
+      "alinti": "risk yönetimi tabiriyle artık historik tren analizlerini",
+      "start_time": 890.7,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "kararlar_ve_gorusler": [
+   {
+    "ifade": "Risk ortamı artıyor, salgınlar, depremler, savaşlar gibi dış faktörler belirsizliği artırıyor.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "03:45",
+      "konusmaci": "Panelistler",
+      "alinti": "artıyor. bir yandan maalesef salgınlar, depremler",
+      "start_time": 225.16,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "03:50",
+      "konusmaci": "Panelistler",
+      "alinti": "savaşlar, doğal afetleri konuşurken diğer taraftan da geleceği",
+      "start_time": 230.12,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Dönüşen trenlerin şirket performansına etkisi finansal sonuçlarda da görülüyor.",
+    "konusmaci": "Moderatör",
+    "kanit": [
+     {
+      "zaman": "04:38",
+      "konusmaci": "Moderatör",
+      "alinti": "somut örnekleriniz varsa, finansal neticilerinize etkisi konusu",
+      "start_time": 278.64,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Yüksek enflasyon dönemlerinde tüketiciler daha güvenli, ödül garantili ürünlere yöneliyor.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "08:55",
+      "konusmaci": "Panelistler",
+      "alinti": "inflasyon tüm dünyada görüyoruz",
+      "start_time": 535.78,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "09:26",
+      "konusmaci": "Panelistler",
+      "alinti": "özellikle inflasyonun yüksek olduğu dönemlerde bunu görüyoruz",
+      "start_time": 566.52,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Premium ürünlerin farklı paketleme tasarımları tüketicinin beyni üzerinde etkili.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "07:31",
+      "konusmaci": "Panelistler",
+      "alinti": "paketleme endüstrüsünün gelişimi ve farklı paketlerde tüketicinin beynine sunulması",
+      "start_time": 451.8,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "08:44",
+      "konusmaci": "Panelistler",
+      "alinti": "çok farklı ürünlerle, çok farklı paketlerle, tüketicimizin karşısında çıkabiliyoruz",
+      "start_time": 524.5,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Mevcut veri ve tren analizleri yeterince okunamıyor.",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "14:46",
+      "konusmaci": "Panelistler",
+      "alinti": "biz driverlerin hepsini doğru şekilde şu anda okuyamıyoruz",
+      "start_time": 886.8,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "riskler": [
+   {
+    "baslik": "Makroekonomik ve jeopolitik belirsizlikler",
+    "onem": "Yüksek",
+    "aciklama": "Salgınlar, depremler, savaşlar gibi dışsal şoklar iş ortamını ve yatırım kararlarını riske atıyor.",
+    "kanit": [
+     {
+      "zaman": "03:45",
+      "konusmaci": "Panelistler",
+      "alinti": "artıyor. bir yandan maalesef salgınlar, depremler",
+      "start_time": 225.16,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "03:50",
+      "konusmaci": "Panelistler",
+      "alinti": "savaşlar, doğal afetleri konuşurken diğer taraftan da geleceği",
+      "start_time": 230.12,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Dönüşüm sürecinde finansal belirsizlik",
+    "onem": "Orta",
+    "aciklama": "Dijital ve sürdürülebilir dönüşüm projelerinin maliyet ve getiri tahminleri net olmayabilir.",
+    "kanit": [
+     {
+      "zaman": "04:38",
+      "konusmaci": "Moderatör",
+      "alinti": "finansal neticelerinize etkisi konusu ile birlikte siz bunu nasıl el aldınız",
+      "start_time": 278.64,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Tüketici tercihlerinin hızlı değişimi",
+    "onem": "Orta",
+    "aciklama": "Tüketici trendlerinin (dönüşen trenler) hızla değişmesi, ürün ve paketleme stratejilerini sürekli yeniden şekillendirmeyi zorunlu kılıyor.",
+    "kanit": [
+     {
+      "zaman": "06:14",
+      "konusmaci": "Panelistler",
+      "alinti": "kısa vadeli değişen trenleri etkileyen mega trenler var",
+      "start_time": 374.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Yüksek enflasyonun tüketici harcamasını kısıtlaması",
+    "onem": "Yüksek",
+    "aciklama": "Enflasyonun yükselmesi, tüketicilerin ödül beklentisini artırırken harcama gücünü azaltıyor.",
+    "kanit": [
+     {
+      "zaman": "08:55",
+      "konusmaci": "Panelistler",
+      "alinti": "inflasyon tüm dünyada görüyoruz",
+      "start_time": 535.78,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "09:26",
+      "konusmaci": "Panelistler",
+      "alinti": "özellikle inflasyonun yüksek olduğu dönemlerde bunu görüyoruz",
+      "start_time": 566.52,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "yonetici_eylem_onerileri": [
+   {
+    "eylem": "Dijital dönüşüm ve sürdürülebilirlik projelerinin önceliğini artırmak",
+    "gerekce": "Dijital ve sürdürülebilir dönüşümün şirket başarısı için kritik olduğu vurgulandı",
+    "kanit": [
+     {
+      "zaman": "03:55",
+      "konusmaci": "Panelistler",
+      "alinti": "sürdürülebilirliği yapayızdaki ayı, digital dönüşüme",
+      "start_time": 235.08,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "04:03",
+      "konusmaci": "Panelistler",
+      "alinti": "getirdiği rüsle ve fırsatlar her zaman gündemimizde",
+      "start_time": 243.46,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Premium segment stratejisini yeniden gözden geçirip paketleme tasarımlarını iyileştirmek",
+    "gerekce": "Premium ürünlerin paketleme tasarımları tüketicinin beyni üzerinde etkili olduğu belirtildi",
+    "kanit": [
+     {
+      "zaman": "07:31",
+      "konusmaci": "Panelistler",
+      "alinti": "paketleme endüstrüsünün gelişimi ve farklı paketlerde tüketicinin beynine sunulması",
+      "start_time": 451.8,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "08:44",
+      "konusmaci": "Panelistler",
+      "alinti": "çok farklı ürünlerle, çok farklı paketlerle, tüketicimizin karşısında çıkabiliyoruz",
+      "start_time": 524.5,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Risk yönetiminde geçmiş trend analizlerini güncelleyerek belirsizliği azaltmak",
+    "gerekce": "Risk ortamının artması ve belirsizliklerin iş ortamını etkilediği vurgulandı",
+    "kanit": [
+     {
+      "zaman": "15:19",
+      "konusmaci": "Panelistler",
+      "alinti": "ciddi bir belirsizlik var bu da insanların üzerine kaygı getiriyor",
+      "start_time": 919.1,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "14:50",
+      "konusmaci": "Panelistler",
+      "alinti": "risk yönetimi tabiriyle artık historik tren analizlerini",
+      "start_time": 890.7,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "ekip_eylemleri": [
+   {
+    "eylem": "Dönüşen trenleri izleyerek ürün portföyünü aylık olarak gözden geçirmek",
+    "ilgili_birim": "Ürün Geliştirme",
+    "oncelik": "Yüksek",
+    "kanit": [
+     {
+      "zaman": "05:08",
+      "konusmaci": "Panelistler",
+      "alinti": "değişen trenlerden önce değişmeyen tren",
+      "start_time": 308.3,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "06:14",
+      "konusmaci": "Panelistler",
+      "alinti": "kısa vadeli değişen trenleri etkileyen mega trenler var",
+      "start_time": 374.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Sürdürülebilir ürün geliştirme sürecinde çevre dostu malzeme kullanımını %30 artırmak",
+    "ilgili_birim": "Tasarım ve Üretim",
+    "oncelik": "Orta",
+    "kanit": [
+     {
+      "zaman": "09:40",
+      "konusmaci": "Panelistler",
+      "alinti": "Tüketicilerin gerçekten topluma faydası daha fazla olan daha çevre dostu",
+      "start_time": 580.44,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "09:46",
+      "konusmaci": "Panelistler",
+      "alinti": "Gerçekten sürdürülebilir konuda ciddiyetle doğru adımları atan şirketler",
+      "start_time": 586.5,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Yapay zeka destekli veri analitiği ile satış ve stok yönetimini otomatikleştirmek",
+    "ilgili_birim": "Operasyon",
+    "oncelik": "Yüksek",
+    "kanit": [
+     {
+      "zaman": "32:32",
+      "konusmaci": "Panelistler",
+      "alinti": "yönetiminde yapay zeka. Ve her an alçıya veya kullandığınız farklı teknolojiri",
+      "start_time": 1952.42,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "36:07",
+      "konusmaci": "Panelistler",
+      "alinti": "Yine yapay zeka işumda da kullanıyoruz.",
+      "start_time": 2167.14,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "kisitlar": "Transkriptte dijital dönüşüm projelerinin finansal tahminleri ve spesifik yatırım miktarları hakkında ayrıntı yok.",
+  "ik": null
+ }
+}

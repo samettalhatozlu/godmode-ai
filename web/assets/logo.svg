@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="t">
+  <title id="t">GodMode AI</title>
+  <defs>
+    <linearGradient id="gm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b5ff0"/>
+      <stop offset="1" stop-color="#1636a3"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="12" fill="url(#gm-bg)"/>
+  <path d="M13.5 12.5h21a4.5 4.5 0 0 1 4.5 4.5v11.5a4.5 4.5 0 0 1-4.5 4.5H22.5l-6.5 5.5v-5.5h-2.5A4.5 4.5 0 0 1 9 28.5V17a4.5 4.5 0 0 1 4.5-4.5z" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M15.5 27l5.5-4.5 4 3 6.5-6.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31.5" cy="19" r="2.8" fill="#7dd3fc"/>
+</svg>

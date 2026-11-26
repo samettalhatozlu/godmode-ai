@@ -1,0 +1,255 @@
+{
+ "meeting_id": 3,
+ "meeting_title": "TÜYİD Zirve 2024 Oturum 1 : CEO Paneli",
+ "generated_at": "2026-11-14 21:05:22",
+ "provider": "groq",
+ "model": "openai/gpt-oss-120b, openai/gpt-oss-20b",
+ "models_used": [
+  "groq:openai/gpt-oss-120b",
+  "groq:openai/gpt-oss-20b"
+ ],
+ "latency_sec": 462.8,
+ "segment_count": 778,
+ "chunk_count": 7,
+ "evidence_total": 18,
+ "evidence_verified": 18,
+ "evidence_verified_pct": 100.0,
+ "brief": {
+  "ozet": "Toplantıda yatırımcı ilişkilerinin yönetim kurulundaki kritik rolü vurgulandı. Dijitalleşme, yapay zeka ve sürdürülebilirlik konularının finans erişimini şekillendireceği belirtildi. Portföy yeniden yapılandırmasıyla sektör çeşitliliği artırıldı. Riskler arasında finansal erişimde dalgalanma ve dijital rekabet yer aldı.",
+  "toplanti_turu": "panel",
+  "ana_temalar": [
+   {
+    "baslik": "Yatırımcı İlişkileri ve Şeffaflık",
+    "aciklama": "Yatırımcı ilişkileri fonksiyonunun şirket yönetiminde kritik bir köprü olduğu ve erken dönemde kurulmasının önemi",
+    "kanit": [
+     {
+      "zaman": "01:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Yönetim kurulunda görevli üyenin bu işe sahip çıkması ve onun dikkatini bu işin üzerine vermemizdi",
+      "start_time": 93.7,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "08:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Halka açıldıktan sonra altı ay içinde yatırımcı ilişkilerinin dünyayı alınması ile ilgili bir yönetim var",
+      "start_time": 513.4,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Dijitalleşme, Yapay Zeka ve Sürdürülebilirlik",
+    "aciklama": "Dijital dönüşüm, yapay zeka ve sürdürülebilirlik konularının finans erişimini ve sektörel rekabeti şekillendireceği",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "digital bir dünya, riskler ve finansı erişim konusuna yeni katılan bir takım oyuncular var",
+      "start_time": 255.3,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "sürdürlebilirlik ve yeşil ekonomiyi yaratmadığımız sürece ... yatırım fonlarının ... gelmesi için önemli bir unsur oldu",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Portföy Yeniden Yapılandırması ve Sektör Çeşitliliği",
+    "aciklama": "Şirket, enerji, otomotiv, finans ve madencilik gibi sektörlerde portföyünü genişleterek dinamik bir yapı oluşturdu",
+    "kanit": [
+     {
+      "zaman": "12:37",
+      "konusmaci": "Panelistler",
+      "alinti": "Portföyü bayağı bir şekillendiriyoruz yatırımcı ilişkilerini daha dönemli hale getiriyor",
+      "start_time": 757.26,
+      "dogrulandi": true
+     },
+     {
+      "zaman": "13:19",
+      "konusmaci": "Panelistler",
+      "alinti": "Enerji, elektronik, sigorta, finans, madencilik ve otomotiv iş kolları anasayfa ayakları haline geldi",
+      "start_time": 799.68,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "kararlar_ve_gorusler": [
+   {
+    "ifade": "Yönetim kurulu ve icra kurulu arasındaki köprünün yatırımcı ilişkileri tarafından sağlanması kritik bir sorumluluktur",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "01:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Kurum Sal yönetimmen değişmez onsuru yönetim kurulu ve icra kurulunun arasındaki en temel köprüye teşkil eden",
+      "start_time": 93.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Dijitalleşme ve yapay zeka, finansal erişimde yeni riskler ve fırsatlar yaratıyor",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "digital bir dünya, riskler ve finansı erişim konusuna yeni katılan bir takım oyuncular var",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "ifade": "Sürdürülebilirlik ve yeşil ekonomi, yatırım fonlarının ilgisini çekmek için vazgeçilmezdir",
+    "konusmaci": "Panelistler",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "sürdürlebilirlik ve yeşil ekonomiyi yaratmadığımız sürece ... yatırım fonlarının ... gelmesi için önemli bir unsur oldu",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "riskler": [
+   {
+    "baslik": "Finansal Erişimde Dalgalanma",
+    "onem": "Yüksek",
+    "aciklama": "Merkez Bankası faiz kararları ve politik krizler, yatırımcıların finansmana erişimini belirsizleştiriyor",
+    "kanit": [
+     {
+      "zaman": "03:15",
+      "konusmaci": "Panelistler",
+      "alinti": "Merkez Bankalarının faiz üzerindeki hareketleri ve kararları yatırımların artık halkı açılmalarla ... ilerleyebileceği yönünde de hepimize bir rüzgar veriyor",
+      "start_time": 195.46,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Dijital ve Yapay Zeka Tabanlı Yeni Oyuncuların Rekabeti",
+    "onem": "Orta",
+    "aciklama": "Dijitalleşme yeni girişimcileri sektöre sokarak geleneksel firmalar için rekabet riskini artırıyor",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "digital bir dünya, riskler ve finansı erişim konusuna yeni katılan bir takım oyuncular var",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "baslik": "Stok Yönetiminde Temkinli Yaklaşım Riski",
+    "onem": "Orta",
+    "aciklama": "Avrupa pazarındaki belirsizlikler nedeniyle stokların sıkı kontrolü zorunlu hale geliyor",
+    "kanit": [
+     {
+      "zaman": "16:19",
+      "konusmaci": "Panelistler",
+      "alinti": "Stokları daha dikkatli yönetme eğilimi var",
+      "start_time": 979.26,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "yonetici_eylem_onerileri": [
+   {
+    "eylem": "Yatırımcı ilişkileri fonksiyonunu erken dönemde kurarak yönetim kurulunda aktif bir rol üstlenmek",
+    "gerekce": "Yatırımcı ilişkileri, yönetim kurulunun ve icra kurulunun arasındaki köprüyü güçlendirir.",
+    "kanit": [
+     {
+      "zaman": "01:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Yönetim kurulunda görevli üyenin bu işe sahip çıkması ve onun dikkatini bu işin üzerine vermemizdi",
+      "start_time": 93.7,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Dijitalleşme ve yapay zeka projelerini sürdürülebilirlik hedefleriyle entegre etmek",
+    "gerekce": "Yeni teknolojiler finansal erişimde risk ve fırsat yaratıyor; sürdürülebilirlik yatırım fonlarını çeker.",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "digital bir dünya, riskler ve finansı erişim konusuna yeni katılan bir takım oyuncular var",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Portföy çeşitliliğini enerji, otomotiv, finans ve madencilik gibi stratejik sektörlerde genişletmek",
+    "gerekce": "Çeşitlilik dinamik bir yapı oluşturur ve yatırımcı ilgisini artırır.",
+    "kanit": [
+     {
+      "zaman": "13:19",
+      "konusmaci": "Panelistler",
+      "alinti": "Enerji, elektronik, sigorta, finans, madencilik ve otomotiv iş kolları anasayfa ayakları haline geldi",
+      "start_time": 799.68,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "ekip_eylemleri": [
+   {
+    "eylem": "Yatırımcı ilişkileri ekibini kurarak düzenli rapor ve toplantı formatı oluşturmak",
+    "ilgili_birim": "Yatırımcı İlişkileri",
+    "oncelik": "Yüksek",
+    "kanit": [
+     {
+      "zaman": "08:33",
+      "konusmaci": "Panelistler",
+      "alinti": "Halka açıldıktan sonra altı ay içinde yatırımcı ilişkilerinin dünyayı alınması ile ilgili bir yönetim var",
+      "start_time": 513.4,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Dijitalleşme ve yapay zeka projelerine yönelik bir proje yönetim ekibi oluşturmak",
+    "ilgili_birim": "Dijital Dönüşüm",
+    "oncelik": "Yüksek",
+    "kanit": [
+     {
+      "zaman": "04:15",
+      "konusmaci": "Panelistler",
+      "alinti": "digital bir dünya, riskler ve finansı erişim konusuna yeni katılan bir takım oyuncular var",
+      "start_time": 255.3,
+      "dogrulandi": true
+     }
+    ]
+   },
+   {
+    "eylem": "Avrupa pazarında stok yönetimini temkinli tutarak kapasite artışı hedefini 300 bin birim seviyesine ulaşmak",
+    "ilgili_birim": "Stok ve Lojistik",
+    "oncelik": "Orta",
+    "kanit": [
+     {
+      "zaman": "17:47",
+      "konusmaci": "Panelistler",
+      "alinti": "Bu yıl son etibarlede kapasiteyi 300 binler çıkartacak projeleri devreye aldık",
+      "start_time": 1067.46,
+      "dogrulandi": true
+     }
+    ]
+   }
+  ],
+  "kisitlar": "Transkriptin kapsamadığı veya belirsiz kalan konular",
+  "ik": null
+ }
+}

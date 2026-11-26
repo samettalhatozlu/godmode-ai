@@ -1,0 +1,29 @@
+node_id,label,type,role,in_degree,out_degree,total_degree,degree_centrality,closeness_centrality,betweenness_centrality,pagerank_score,cascade_financial_exposure_tl,bottleneck_status
+R_SLA_BANK,Kurumsal Banka SLA Riski,Risk,Sözleşme Cezası,3,1,4,0.1481,0.4222,0.2393,0.043,275920.0,Kritik Darboğaz : Yedekleme Gerekli
+R_400MS,400ms Ödeme Gecikme Riski,Risk,Kritik Gelir Kaybı,3,3,6,0.2222,0.4419,0.2094,0.0575,330780.0,Kritik Darboğaz : Yedekleme Gerekli
+M_BANK_SLA,Banka Kurumsal Sözleşme,Toplantı,Kurumsal Satış,1,2,3,0.1111,0.3654,0.1994,0.0358,551008.0,Kritik Darboğaz : Yedekleme Gerekli
+P_DENIZ,Deniz Aydın,Kişi,İş Analisti ve FinOps,0,3,3,0.1111,0.3065,0.1709,0.0381,531660.0,Kritik Darboğaz : Yedekleme Gerekli
+M_SPRINT25,Sprint 25 Planlama,Toplantı,Mühendislik,4,3,7,0.2593,0.3878,0.1453,0.07,332408.0,Kritik Darboğaz : Yedekleme Gerekli
+M_FINOPS,Q2 Finansal Bütçe,Toplantı,Finans ve Yönetim,2,2,4,0.1481,0.2533,0.0969,0.0519,286920.0,Kritik Darboğaz : Yedekleme Gerekli
+DEPT_SALES,Kurumsal Satış ve Gelir,Departman,Gelir Etkisi,3,0,3,0.1111,0.3878,0.048,0.0315,280000.0,Yüksek Etkili Düğüm
+P_AHMET,Ahmet Yılmaz,Kişi,Teknik Lider,0,5,5,0.1852,0.3725,0.0432,0.0488,492178.0,Yüksek Etkili Düğüm
+C_RABBITMQ,RabbitMQ Kargo Kuyruk Geçişi,Taahhüt,Perşembe Termini,3,1,4,0.1481,0.3393,0.0342,0.0418,200840.0,Yüksek Etkili Düğüm
+DEPT_MOBILE,Mobil Uygulama Ekibi,Departman,Bağımlı Birim,3,0,3,0.1111,0.3276,0.0157,0.0315,85000.0,Dengeli Dağılım
+D_REDIS,Redis Önbellek Kararı,Karar,Mimari Onay,2,2,4,0.1481,0.3654,0.0076,0.0392,282545.0,Dengeli Dağılım
+M_ISO27001,ISO 27001 Güvenlik Denetimi,Toplantı,Bilgi Güvenliği,1,3,4,0.1481,1.0,0.0057,0.0495,469981.0,Dengeli Dağılım
+P_BURAK_D,Burak Demir,Kişi,Backend Mimarı,0,2,2,0.0741,0.3016,0.0057,0.0227,350838.0,Dengeli Dağılım
+P_AYSE,Ayşe Kaya,Kişi,Mobil Ekip Lideri,0,2,2,0.0741,0.2923,0.0038,0.0228,227078.0,Dengeli Dağılım
+P_ELIF,Elif Yıldız,Kişi,Siber Güvenlik Lideri,0,3,3,0.1111,0.8,0.0014,0.0379,499612.0,Dengeli Dağılım
+D_KMS,KMS AES-256 Şifreleme Kararı,Karar,Güvenlik Onayı,2,1,3,0.1111,0.8,0.0014,0.0379,356875.0,Dengeli Dağılım
+P_KEMAL,Kemal Şahin,Kişi,Finans Direktörü,0,2,2,0.0741,0.2065,0.0,0.0285,313380.0,Dengeli Dağılım
+P_BURAK_O,Burak Özkan,Kişi,İK Lideri,0,2,2,0.0741,1.0,0.0,0.0357,148140.0,Dengeli Dağılım
+P_CANAN,Canan Kaya,Kişi,Kıdemli Ürün Yöneticisi,0,2,2,0.0741,0.2879,0.0,0.0241,215740.0,Dengeli Dağılım
+M_LOGISTICS,Tedarik ve Kargo Entegrasyonu,Toplantı,Operasyon,1,1,2,0.0741,0.2879,0.0,0.0225,186395.0,Dengeli Dağılım
+M_HR_SELIN,Selin Yılmaz Mülakatı,Toplantı,İnsan Kaynakları,1,1,2,0.0741,1.0,0.0,0.0357,127260.0,Dengeli Dağılım
+D_OFFER,Selin Yılmaz Teklif Kararı,Karar,İK Onayı,2,0,2,0.0741,1.0,0.0,0.0357,90000.0,Dengeli Dağılım
+D_LOCAL_AI,Şirket İçi Yerel LLM Kararı,Karar,Yönetim Kurulu Onayı,1,1,2,0.0741,0.3333,0.0,0.0246,445488.0,Dengeli Dağılım
+C_FINOPS,FinOps Otomatik Kapatma Betiği,Taahhüt,Pazartesi Termini,2,0,2,0.0741,0.2468,0.0,0.0272,180000.0,Dengeli Dağılım
+C_SWAGGER,Mobil API Swagger Teslimi,Taahhüt,Salı Termini,2,0,2,0.0741,0.2879,0.0,0.0241,65000.0,Dengeli Dağılım
+C_CRON_DEL,90 Günlük Ses İmha Otomasyonu,Taahhüt,Pazartesi Termini,2,0,2,0.0741,0.6667,0.0,0.0266,140000.0,Dengeli Dağılım
+R_S3_OPEN,Açık Depolama Kovası Riski,Risk,KVKK Ceza Riski,2,0,2,0.0741,0.6667,0.0,0.0266,250000.0,Dengeli Dağılım
+R_CLOUD_WASTE,Atıl GPU Sunucu Maliyet Riski,Risk,Bütçe Aşımı,2,0,2,0.0741,0.2065,0.0,0.0285,80000.0,Dengeli Dağılım

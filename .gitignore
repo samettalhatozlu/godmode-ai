@@ -1,0 +1,43 @@
+# İşletim sistemi ve editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Gizli anahtarlar (yalnızca .env.example depoya eklenir)
+.env
+.env.*
+!.env.example
+
+# Python önbelleği ve sanal ortamlar
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Çalışma zamanı dosyaları
+*.db-shm
+*.db-wal
+data/recordings/
+data/decision_briefs/.cache/
+
+# Büyük medya ve ofis dosyaları (ham kayıtlar depoya eklenmez)
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.mov
+*.docx
+*.pptx
+*.pdf
+
+# Kullanıcı hesapları ve oturumlar (depoya eklenmez)
+data/auth.db
+
+# Tam transkriptler dağıtılmaz (telif hakları); yalnızca data/timings/ altındaki zaman bilgisi yer alır
+data/transcripts/
+
+
+# Dışa aktarım kopyaları (make export ile yeniden üretilir)
+data/datasets/*.json

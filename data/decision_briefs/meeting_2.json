@@ -1,0 +1,489 @@
+{
+  "meeting_id": 2,
+  "meeting_title": "Kıdemli Backend Geliştirici Teknik Mülakatı : Aday İsmail",
+  "generated_at": "2026-11-14 17:52:51",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "models_used": [
+    "groq:openai/gpt-oss-120b"
+  ],
+  "latency_sec": 551.3,
+  "segment_count": 935,
+  "chunk_count": 7,
+  "evidence_total": 41,
+  "evidence_verified": 41,
+  "evidence_verified_pct": 100.0,
+  "brief": {
+    "ozet": "Aday İsmail, 6‑7 yıllık profesyonel deneyimiyle senior backend pozisyonu için teknik mülakatı tamamladı. CI/CD pipeline, mikroservis bağımsızlığı ve loglama konularında detaylı bilgi verdi; aynı zamanda sahte iş ilanı senaryosu üzerinden gerçek gereksinim uyumsuzluğu riskleri tartışıldı.",
+    "toplanti_turu": "mulakat",
+    "ana_temalar": [
+      {
+        "baslik": "Sahte iş ilanı ile mülakat senaryosu",
+        "aciklama": "Mülakatçı, adayın CV'sine uygun sahte bir senior pozisyon ilanı hazırladığını ve bu ilan üzerinden değerlendirme yaptıklarını açıkladı.",
+        "kanit": [
+          {
+            "zaman": "01:24",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Bu iş ilanını biz şirkette yayınlamışırız. İsmail'de o ilanı başvurumuş gibi değerlendiyoruz.",
+            "start_time": 84.6,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "02:01",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Bu ilanı ben İsmail'in CVSine göre hazırladım. İsmail de bize başvurmuş ve şu an o mülakatı yapıyormuşuz gibi.",
+            "start_time": 121.4,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "baslik": "CI/CD pipeline ve otomasyon",
+        "aciklama": "Aday, CI/CD süreçlerinin yapılandırılması, repository ve hedef tanımlamanın önemi hakkında bilgi verdi.",
+        "kanit": [
+          {
+            "zaman": "15:56",
+            "konusmaci": "Aday",
+            "alinti": "CICD pipeline'ı...",
+            "start_time": 956.6,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "16:10",
+            "konusmaci": "Aday",
+            "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+            "start_time": 970.5,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "baslik": "Mikroservis bağımsızlığı ve loglama önemi",
+        "aciklama": "Aday, mikroservislerin bağımsız çalışması ve izlenebilirliği için kapsamlı loglamanın kritik olduğunu vurguladı.",
+        "kanit": [
+          {
+            "zaman": "35:39",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "bağımsız servisler oluşturmaya çalışıyoruz",
+            "start_time": 2139.22,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "36:31",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+            "start_time": 2191.2,
+            "dogrulandi": true
+          }
+        ]
+      }
+    ],
+    "kararlar_ve_gorusler": [
+      {
+        "ifade": "Aday 6‑7 yıldır farklı ölçeklerde profesyonel yazılım geliştiricisi olarak çalışıyor.",
+        "konusmaci": "Aday (İsmail)",
+        "kanit": [
+          {
+            "zaman": "05:45",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "Yaklaşık 6-7 yıldır profesyonel çekililer, yazılım geliştiriciler ile uğraşıyorum.",
+            "start_time": 345.46,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "ifade": "Aday, on‑premise ve bulut çözümlerinde deneyim sahibi.",
+        "konusmaci": "Aday (İsmail)",
+        "kanit": [
+          {
+            "zaman": "05:45",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "Şirketlerde 10 prems çözümlerde kullandık, kılat çözümlerde kullandık.",
+            "start_time": 345.46,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "ifade": "Loglama eksikliği mesaj kaybına ve sistem görünürlüğünün kaybolmasına yol açar.",
+        "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+        "kanit": [
+          {
+            "zaman": "36:26",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Mesaj kayboldu. Mesaj nerede?",
+            "start_time": 2186.2,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "36:31",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+            "start_time": 2191.2,
+            "dogrulandi": true
+          }
+        ]
+      }
+    ],
+    "riskler": [
+      {
+        "baslik": "Gerçek iş gereksinimleriyle uyumsuzluk riski",
+        "onem": "Yüksek",
+        "aciklama": "Sahte ilan gerçek pozisyonun sorumluluklarını tam yansıtmayabilir, adayın beklentisi farklı olabilir.",
+        "kanit": [
+          {
+            "zaman": "02:41",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Bir adayın sizin ihtiyaçlarınızda yüzde yüz uyduğu bir senaryo her zaman gerçekleşmiyor.",
+            "start_time": 160.4,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "baslik": "CI/CD pipeline'ın karmaşıklığı ve hatalı yapılandırma riski",
+        "onem": "Orta",
+        "aciklama": "Pipeline kurulumu için doğru repository ve hedef tanımlamanın kritik olması, hatalı yapılandırmada dağıtım hatalarına yol açabilir.",
+        "kanit": [
+          {
+            "zaman": "16:10",
+            "konusmaci": "Aday",
+            "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+            "start_time": 970.5,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "baslik": "Mesaj kaybı ve izlenemezlik",
+        "onem": "Yüksek",
+        "aciklama": "Loglama eksikliği nedeniyle mesajların nerede takıldığı ve kaybolduğu tespit edilemez, sistem güvenilirliği azalır.",
+        "kanit": [
+          {
+            "zaman": "36:26",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Mesaj kayboldu. Mesaj nerede?",
+            "start_time": 2186.2,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "36:31",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+            "start_time": 2191.2,
+            "dogrulandi": true
+          }
+        ]
+      }
+    ],
+    "yonetici_eylem_onerileri": [
+      {
+        "eylem": "Sahte iş ilanı senaryosunun gerçek iş gereksinimleriyle uyumunu değerlendirmek ve benzer durumların tekrarlanmaması için ilan hazırlama sürecine denetim eklemek",
+        "gerekce": "İlanın adayın CV'sine göre hazırlanması gerçek pozisyonun sorumluluklarını tam yansıtmayabilir, bu da beklenti uyumsuzluğuna yol açabilir.",
+        "kanit": [
+          {
+            "zaman": "02:01",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Bu ilanı ben İsmail'in CVSine göre hazırladım. İsmail de bize başvurmuş ve şu an o mülakatı yapıyormuşuz gibi.",
+            "start_time": 121.4,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "02:41",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Bir adayın sizin ihtiyaçlarınızda yüzde yüz uyduğu bir senaryo her zaman gerçekleşmiyor.",
+            "start_time": 160.4,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "eylem": "CI/CD pipeline için standart bir şablon, dokümantasyon ve repository yapılandırma kılavuzu oluşturmak",
+        "gerekce": "Aday pipeline kurulumu için doğru repository ve hedef tanımlamanın kritik olduğunu vurguladı; eksik yapılandırma hatalı dağıtıma neden olabilir.",
+        "kanit": [
+          {
+            "zaman": "16:10",
+            "konusmaci": "Aday",
+            "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+            "start_time": 970.5,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "eylem": "Loglama stratejisi ve izlenebilirlik için şirket çapında bir rehber hazırlayıp, mikroservislerde zorunlu loglama standartlarını uygulamaya koymak",
+        "gerekce": "Loglama eksikliği mesaj kaybına ve sistem görünürlüğünün kaybolmasına yol açıyor; aday bu sorunun kritik olduğunu belirtti.",
+        "kanit": [
+          {
+            "zaman": "36:26",
+            "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+            "alinti": "Mesaj kayboldu. Mesaj nerede?",
+            "start_time": 2186.2,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "36:31",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+            "start_time": 2191.2,
+            "dogrulandi": true
+          }
+        ]
+      }
+    ],
+    "ekip_eylemleri": [
+      {
+        "eylem": "Mevcut mikroservislerde loglama altyapısını gözden geçirip, eksik log noktalarını ekleyerek izlenebilirliği artırmak",
+        "ilgili_birim": "Backend Geliştirme",
+        "oncelik": "Yüksek",
+        "kanit": [
+          {
+            "zaman": "35:39",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "bağımsız servisler oluşturmaya çalışıyoruz",
+            "start_time": 2139.22,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "36:31",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+            "start_time": 2191.2,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "eylem": "CI/CD pipeline için belirlenen şablona göre yeni bir repository oluşturup, hedef ortamı tanımlayarak otomasyonun ilk aşamasını tamamlamak",
+        "ilgili_birim": "DevOps",
+        "oncelik": "Orta",
+        "kanit": [
+          {
+            "zaman": "15:56",
+            "konusmaci": "Aday",
+            "alinti": "CICD pipeline'ı...",
+            "start_time": 956.6,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "16:10",
+            "konusmaci": "Aday",
+            "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+            "start_time": 970.5,
+            "dogrulandi": true
+          }
+        ]
+      },
+      {
+        "eylem": "Retry mekanizması için exponential backoff algoritmasını kodlayıp, ilgili servislerde test ortamında doğrulamak",
+        "ilgili_birim": "Backend Geliştirme",
+        "oncelik": "Orta",
+        "kanit": [
+          {
+            "zaman": "38:28",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "bir milisani sonra tekrar çağırmanın bir anlamı yok",
+            "start_time": 2308.7,
+            "dogrulandi": true
+          },
+          {
+            "zaman": "39:05",
+            "konusmaci": "Aday (İsmail)",
+            "alinti": "Exponan şıl deniyor sanırım o şeklinde bir mantık",
+            "start_time": 2345.3,
+            "dogrulandi": true
+          }
+        ]
+      }
+    ],
+    "kisitlar": "Transkriptte adayın mevcut takım yapısı, maaş beklentisi ve işe alım sürecinin sonraki adımları hakkında bilgi bulunmamaktadır.",
+    "ik": {
+      "aday": "İsmail",
+      "pozisyon": "Kıdemli Backend Geliştirici",
+      "star": {
+        "durum": {
+          "puan": 4,
+          "degerlendirme": "Mikroservis bağımsızlığı ve izlenebilirliği gerektiğini net bir şekilde ifade etmiş.",
+          "kanit": [
+            {
+              "zaman": "35:39",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "bağımsız servisler oluşturmaya çalışıyoruz",
+              "start_time": 2139.22,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "36:31",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+              "start_time": 2191.2,
+              "dogrulandi": true
+            }
+          ]
+        },
+        "gorev": {
+          "puan": 3,
+          "degerlendirme": "Retry stratejisi için exponential backoff önerisi sunmuş, fakat kavramı tam olarak açıklayamamış.",
+          "kanit": [
+            {
+              "zaman": "38:28",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "bir milisani sonra tekrar çağırmanın bir anlamı yok",
+              "start_time": 2308.7,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "39:05",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "Exponan şıl deniyor sanırım o şeklinde bir mantık",
+              "start_time": 2345.3,
+              "dogrulandi": true
+            }
+          ]
+        },
+        "eylem": {
+          "puan": 4,
+          "degerlendirme": "CI/CD pipeline için repository ve hedef tanımlamanın önemini vurgulamış, uygulanabilir bir öneri sunmuş.",
+          "kanit": [
+            {
+              "zaman": "16:10",
+              "konusmaci": "Aday",
+              "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+              "start_time": 970.5,
+              "dogrulandi": true
+            }
+          ]
+        },
+        "sonuc": {
+          "puan": 3,
+          "degerlendirme": "Bağımlılık yönetiminin derleme hatalarını önleyeceğini belirtmiş, ancak somut örneklerle desteklememiş.",
+          "kanit": [
+            {
+              "zaman": "44:14",
+              "konusmaci": "Aday",
+              "alinti": "C Procesi'ne derlemek lazım ki önünce onun çıktısı olan DGL'i de yükleyeyim.",
+              "start_time": 2653.38,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "48:50",
+              "konusmaci": "Aday",
+              "alinti": "Projeyi derlemeyi başlatacağım önce, bağlılıklarını derlemem lazım önce.",
+              "start_time": 2930.2,
+              "dogrulandi": true
+            }
+          ]
+        }
+      },
+      "teknik_konular": [
+        "CI/CD",
+        "Mikroservis bağımsızlığı",
+        "Loglama stratejileri",
+        "Retry ve exponential backoff",
+        "On‑premise ve bulut çözümleri"
+      ],
+      "guclu_yonler": [
+        {
+          "ifade": "Aday 6‑7 yıldır farklı ölçeklerde profesyonel yazılım geliştiricisi olarak çalışıyor.",
+          "kanit": [
+            {
+              "zaman": "05:45",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "Yaklaşık 6-7 yıldır profesyonel çekililer, yazılım geliştiriciler ile uğraşıyorum.",
+              "start_time": 345.46,
+              "dogrulandi": true
+            }
+          ]
+        },
+        {
+          "ifade": "Aday on‑premise ve bulut çözümlerinde deneyim sahibidir.",
+          "kanit": [
+            {
+              "zaman": "05:45",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "Şirketlerde 10 prems çözümlerde kullandık, kılat çözümlerde kullandık.",
+              "start_time": 345.46,
+              "dogrulandi": true
+            }
+          ]
+        },
+        {
+          "ifade": "Mikroservis bağımsızlığı ve izlenebilirliği konusunda farkındalık gösteriyor.",
+          "kanit": [
+            {
+              "zaman": "35:39",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "bağımsız servisler oluşturmaya çalışıyoruz",
+              "start_time": 2139.22,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "36:31",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+              "start_time": 2191.2,
+              "dogrulandi": true
+            }
+          ]
+        }
+      ],
+      "gelisim_alanlari": [
+        {
+          "ifade": "CI/CD pipeline’ın karmaşıklığını azaltmak ve standartlaştırmak gerekiyor.",
+          "kanit": [
+            {
+              "zaman": "16:10",
+              "konusmaci": "Aday",
+              "alinti": "Pipeline için bir repository ve bir hedef vermemiz lazım",
+              "start_time": 970.5,
+              "dogrulandi": true
+            }
+          ]
+        },
+        {
+          "ifade": "Retry stratejisinde exponential backoff uygulaması daha net tanımlanmalı.",
+          "kanit": [
+            {
+              "zaman": "38:28",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "bir milisani sonra tekrar çağırmanın bir anlamı yok",
+              "start_time": 2308.7,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "39:05",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "Exponan şıl deniyor sanırım o şeklinde bir mantık",
+              "start_time": 2345.3,
+              "dogrulandi": true
+            }
+          ]
+        },
+        {
+          "ifade": "Loglama kapsamı ve merkezi izleme mekanizmaları güçlendirilmeli.",
+          "kanit": [
+            {
+              "zaman": "36:26",
+              "konusmaci": "Teknoloji Lideri (Mülakatçı)",
+              "alinti": "Mesaj kayboldu. Mesaj nerede?",
+              "start_time": 2186.2,
+              "dogrulandi": true
+            },
+            {
+              "zaman": "36:31",
+              "konusmaci": "Aday (İsmail)",
+              "alinti": "iyi bir loglama yapımızın olması gerekiyor ki",
+              "start_time": 2191.2,
+              "dogrulandi": true
+            }
+          ]
+        }
+      ],
+      "oneri": {
+        "karar": "Koşullu Olumlu",
+        "gerekce": "Aday, 6‑7 yıllık deneyimi ve mikroservis, CI/CD, loglama konularındaki bilinçli yaklaşımlarıyla güçlü bir aday. Ancak CI/CD süreçlerinin standartlaştırılması ve retry mekanizmalarının netleştirilmesi gibi alanlarda ek eğitim ve mentorluk gerekmektedir."
+      }
+    }
+  }
+}
