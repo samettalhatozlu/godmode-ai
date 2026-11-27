@@ -131,8 +131,9 @@ SCENARIO_DEFINITIONS = {
         "title": "Senaryo 2: Kıdemli Backend Geliştirici İsmail : İşe Alım ve Teklif Alternatifleri Karar Modeli",
         "decision_context": (
             "59 dakikalık gerçek mülakat kaydı (Toplantı #2 : Senior Yazılımcı Mülakatı #3.mp3) ve "
-            "Campion vd. (1997) yapılandırılmış STAR metodolojisi doğrultusunda aday İsmail için en uygun "
-            "işe alım, seviye ve teklif paketinin AHP ve TOPSIS çok kriterli karar modelleriyle bilimsel tespiti."
+            "Campion vd. (1997) yapılandırılmış STAR yaklaşımı doğrultusunda aday İsmail için işe alım, seviye ve "
+            "teklif seçeneklerinin AHP ve TOPSIS ile karşılaştırılması. Seçenek puanları, mülakat raporu dikkate "
+            "alınarak analist tarafından verilmiş varsayımsal değerlerdir."
         ),
         "criteria": [
             {
@@ -140,21 +141,21 @@ SCENARIO_DEFINITIONS = {
                 "name": "STAR Metodolojisi Kanıt ve Sonuç Kalitesi",
                 "type": "benefit",
                 "unit": "Puan 1-5",
-                "description": "59 dk ses kaydındaki somut durum, görev, eylem ve ölçülebilir sonuç (P99: 65ms, zero-starvation)",
+                "description": "Mülakatta anlatılan durum, görev, eylem ve sonuçların somutluğu (mülakat raporundaki STAR puanları: 4, 3, 4, 3)",
             },
             {
                 "code": "C2",
                 "name": "Teknik Mimari Derinlik ve Concurrency Yetkinliği",
                 "type": "benefit",
                 "unit": "Puan 0-100",
-                "description": ".NET Task.WhenAll, ThreadPool, Redis önbellek katmanı ve dağıtık kilit mimarisi derinliği",
+                "description": "Mikroservis bağımsızlığı, loglama, CI/CD, yeniden deneme (retry) ve derleme bağımlılıkları konularındaki teknik derinlik",
             },
             {
                 "code": "C3",
                 "name": "Kurumsal Kültür Uyumu ve İletişim Dengesi",
                 "type": "benefit",
                 "unit": "Puan 0-100",
-                "description": "Mülakat konuşma dengesi (%67 aday / %33 mülakatçı), problem ele alış yaklaşımı ve paydaş iletişimi",
+                "description": "Mülakattaki konuşma dengesi (kural tabanlı rol tahminiyle yaklaşık %76 aday / %24 mülakatçı), problem ele alış yaklaşımı ve iletişim",
             },
             {
                 "code": "C4",
@@ -185,8 +186,8 @@ SCENARIO_DEFINITIONS = {
                 "meeting_ref": "Toplantı #2 : Kıdemli Backend Geliştirici Teknik Mülakatı (59 Dk Gerçek MP3 Kaydı)",
                 "raw_scores": [4.82, 95.0, 94.0, 92.0, 20.0],
                 "business_outcome": (
-                    "59 dakikalık ses kaydında P99 yanıt süresini 65ms'ye indiren asenkron mimari, "
-                    "thread pool starvation önleme ve Redis dağıtık kilit deneyimiyle doğrudan iş teklifi sunulması bilimsel olarak onaylanmıştır."
+                    "Mülakat raporu adayı Koşullu Olumlu değerlendirmiştir: mikroservis, loglama ve CI/CD konuları güçlü yön, "
+                    "retry yaklaşımı ve CI/CD standartları gelişim alanıdır. Kıdemli seviyede teklif, ilk aylarda hedefli mentorluk planıyla önerilir."
                 ),
             },
             {
@@ -205,8 +206,8 @@ SCENARIO_DEFINITIONS = {
                 "meeting_ref": "Toplantı #2 : Kıdemli Backend Geliştirici Teknik Mülakatı (59 Dk Gerçek MP3 Kaydı)",
                 "raw_scores": [4.10, 82.0, 86.0, 74.0, 15.0],
                 "business_outcome": (
-                    "Adayın 59 dakikalık mülakatta kanıtladığı dağıtık mimari yetkinliği bu bandın "
-                    "oldukça üzerinde olup adayı rakip firmalara kaptırma riski taşır."
+                    "Adayın 6-7 yıllık deneyimi ve mülakatta gösterdiği teknik yeterlilik bu bandın "
+                    "üzerinde olup adayı başka firmalara kaptırma riski taşır."
                 ),
             },
             {

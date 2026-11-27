@@ -227,7 +227,7 @@ def evaluate_random_forest(all_commitments: list, all_hr: list):
 
     # Aktif ve yeni eklenen toplantı taahhütlerinin tamamı için canlı tahminler
     active_predictions = []
-    # 16 toplantıya bağlı çekirdek taahhütler ve arayüzden canlı eklenen taahhütler (eğitimde kullanılmaz)
+    # 16 toplantıya bağlı çekirdek taahhütler (eğitim kümesinin içindedir; örneklem içi tahmin) ve arayüzden canlı eklenen taahhütler
     for row in commitment_dataset[:16] + live_commitments:
         prob = rf.predict_proba(row)
         risk_level = "Kritik Risk" if prob >= 0.68 else ("Orta Risk" if prob >= 0.42 else "Düşük Risk")
